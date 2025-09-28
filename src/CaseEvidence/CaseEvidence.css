@@ -1,0 +1,449 @@
+.case-evidence-container {
+    padding: 30px;
+    font-family: 'Poppins', sans-serif;
+    background: white; /* Match the white background */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-left: 260px; /* Add: match sidebar width when open */
+    transition: margin-left 0.3s;
+}
+ 
+.case-evidence-container h2 {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+ 
+.case-evidence-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    gap: 15px; /* Increase gap for better spacing */
+}
+ 
+.case-evidence-filters input,
+.case-evidence-filters select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    width: 300px;
+    height: 40px; /* Adjust height for consistency */
+}
+ 
+.case-evidence-table-container {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    margin-top: 20px;
+    width: 100%; /* Make table container full width for responsiveness */
+}
+ 
+.case-evidence-table {
+    width: 95%; /* Adjust width to make the table slightly bigger */
+    margin: 0 auto; /* Center the table */
+    border-collapse: collapse;
+    border: 1px solid #dee2e6;
+    background: #ffffff;
+    margin-top: 0; /* Remove extra margin */
+}
+ 
+.case-evidence-table th {
+    background: #002855; /* Dark blue background */
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    font-size: 16px; /* Adjust font size for better readability */
+    text-transform: uppercase;
+}
+ 
+.case-evidence-table th:first-child {
+    border-radius: 8px 0 0 0; /* Rounded top-left corner for Evidence ID */
+}
+
+.case-evidence-table th:last-child {
+    border-radius: 0 8px 0 0; /* Rounded top-right corner for Action */
+}
+ 
+.case-evidence-table th,
+.case-evidence-table td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #dee2e6;
+}
+ 
+.case-evidence-table td {
+    font-size: 14px; /* Adjust font size for consistency */
+}
+ 
+.case-evidence-table tr:hover {
+    background: #f1f3f5; /* Light hover effect */
+}
+ 
+.case-evidence-status-badge {
+    
+    color:#155724;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9em; /* Slightly larger badge text */
+    color: #218838;
+}
+ 
+.case-evidence-status-badge.pending {
+    background-color: #f8d7da; /* Light red */
+    color: #721c24; /* Dark red */
+}
+ 
+.case-evidence-status-badge.approved {
+    background-color: #d4edda; /* Light green */
+    color: #155724; /* Dark green */
+}
+ 
+.case-evidence-status-badge.rejected {
+    background-color: #fbe8a6; /* Light yellow */
+    color: #856404; /* Dark yellow */
+}
+ 
+.case-evidence-view-btn {
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    padding: 8px 16px; /* Adjust button size */
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    font-size: 14px; /* Adjust font size */
+}
+ 
+.case-evidence-view-btn:hover {
+    background-color: #0056b3;
+}
+ 
+.case-evidence-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.case-evidence-modal-content {
+  background: #fff;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 16px;
+  max-width: 90%;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+
+.case-evidence-modal-close {
+  margin-top: 18px;
+  padding: 10px 24px;
+  background-color: #e04f4f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  align-self: flex-end;
+  transition: background 0.2s;
+}
+.case-evidence-modal-close:hover {
+  background-color: #1d4ed8;
+}
+ 
+.case-evidence-modal-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+ 
+.case-evidence-modal-actions button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px; /* Adjust font size for buttons */
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+ 
+.case-evidence-approve-btn {
+    background-color: #28a745;
+    color: white;
+}
+ 
+.case-evidence-reject-btn {
+    background-color: #dc3545;
+    color: white;
+}
+ 
+.case-evidence-approve-btn:hover {
+    background-color: #218838;
+}
+ 
+.case-evidence-reject-btn:hover {
+    background-color: #c82333;
+}
+ 
+@media (max-width: 768px) {
+    .case-evidence-container {
+        margin-left: 60px !important; /* Move container further to the right */
+        align-items: center;
+        padding: 16px;
+        justify-content: center; /* Center vertically if needed */
+        display: flex;
+    }
+ 
+    .case-evidence-filters {
+        flex-direction: column;
+        gap: 10px;
+    }
+ 
+    .case-evidence-filters input,
+    .case-evidence-filters select {
+        width: 100%;
+    }
+ 
+    .case-evidence-modal-content {
+        flex-direction: column;
+        width: 95%;
+        gap: 10px;
+        max-height: 85vh;
+    }
+ 
+    .case-evidence-card-list {
+        width: 100%;
+        max-width: 420px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+ 
+    .case-evidence-card {
+        width: 100%;
+        max-width: 420px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+ 
+/* CaseEvidence Pagination - Profile style */
+.CaseEvidence-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.CaseEvidence-pagination button {
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: none;
+  background: #2c2c78;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.CaseEvidence-pagination button:disabled {
+  background: #ccc;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.CaseEvidence-pagination span {
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .CaseEvidence-pagination {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  .CaseEvidence-pagination button {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+  .CaseEvidence-pagination span {
+    font-size: 12px;
+  }
+}
+
+/* CaseEvidence Mobile Card Layout */
+.case-evidence-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.case-evidence-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.case-evidence-card.organized {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  max-width: 420px;
+}
+
+.case-evidence-card-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.case-evidence-card-label {
+  font-weight: 600;
+  color: #002855;
+  font-size: 15px;
+  min-width: 120px;
+}
+
+.case-evidence-card-value {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.case-evidence-status-text {
+  font-weight: bold;
+}
+.case-evidence-status-text.in-progress {
+  color: #dc3545;
+}
+.case-evidence-status-text.resolved {
+  color: #28a745;
+}
+.case-evidence-status-text.evidence-submitted {
+  color: #ffc107;
+}
+.case-evidence-status-text.pending {
+  color: #007bff;
+}
+
+.case-evidence-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.case-evidence-card-actions.organized {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.case-evidence-view-btn {
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    padding: 8px 16px; /* Adjust button size */
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    font-size: 14px; /* Adjust font size */
+}
+ 
+.case-evidence-view-btn:hover {
+    background-color: #0056b3;
+}
+
+.case-evidence-view-btn.organized {
+  width: 100%;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 0;
+  transition: background 0.2s;
+}
+.case-evidence-view-btn.organized:hover {
+  background: #0056b3;
+}
+
+.case-evidence-pdf-btn.organized {
+  display: inline-block;
+  background: #28a745;
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 4px;
+  margin-bottom: 0;
+  transition: background 0.2s;
+}
+.case-evidence-pdf-btn.organized:hover {
+  background: #218838;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .case-evidence-table {
+    display: none;
+  }
+  .case-evidence-card-list {
+    display: flex;
+  }
+}

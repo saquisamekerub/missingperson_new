@@ -1,0 +1,1347 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Layout */
+.cases-layout {
+    display: flex;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background-color: #f5f7fa;
+    flex-direction: row;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+   
+/* Sidebar styles */
+.sidebar-hidden .Sidebar {
+    display: none;
+}
+   
+/* Page Container */
+.cases-page {
+    flex-grow: 1;
+    padding: 2rem;
+    transition: margin-left 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 20px; /* Add space at the top */
+}
+   
+.cases-page.sidebar-hidden {
+  margin-left: 0 !important;
+}
+   
+.cases-page-container {
+    max-width: 100%;
+    margin: 0 auto;
+    margin-top: 20px; /* Add space at the top */
+}
+   
+.cases-h1 {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+   
+/* Filter & Search */
+.cases-filter-search {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cases-filter-search-horizontal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cases-select,
+.search-by-name {
+    width: 300px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow effect */
+    transition: box-shadow 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.cases-select {
+  width: 200px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.cases-search {
+  width: 300px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.cases-select:hover,
+.search-by-name:hover {
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow on hover */
+}
+
+/* Table */
+.cases-table-container {
+    overflow-x: auto;
+}
+   
+.cases-table {
+    width: 100%;
+    border-collapse: collapse; /* Ensure borders are shared between cells */ 
+    background-color: #fff;
+    border-radius: 0; /* Remove general border-radius */
+    overflow: hidden; /* Ensure content stays within rounded corners */
+}
+   
+.cases-table th {
+    background-color: #002855; /* Dark blue background */
+    color: white; /* White text */
+    text-align: center; /* Center-align the header text */
+    padding: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 8px 8px 0 0; /* Add rounded corners to the top of the table */
+}
+
+/* Fix width for the ACTIONS column */
+.cases-table th:last-child,
+.cases-table td:last-child {
+    width: 220px;
+    max-width: 220px;
+    min-width: 220px;
+    text-align: center;
+    /* Prevent shrinking/growing */
+    box-sizing: border-box;
+    padding: 0;
+}
+   
+.cases-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Report Details Table */
+.report-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+}
+
+.report-details-table td {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.report-details-table td:first-child {
+  font-weight: bold;
+  background-color: #f9f9f9;
+  width: 40%;
+}
+
+.report-details-table td:last-child { 
+  color: #333;
+}
+   
+/* Status Colors */
+.cases-resolved {
+    color: green; /* Light green */
+    font-weight: 700; /* Bold */
+}
+   
+.cases-unresolved {
+    color: red;
+    font-weight: 700; /* Bold */
+}
+
+/* Add this for Evidence Submitted status */
+.cases-evidence-submitted {
+    color: red;
+    font-weight: 700;
+}
+
+/* Status Colors for mobile/card view */
+.cases-card-value.cases-resolved {
+    color: green;
+    font-weight: 700;
+}
+.cases-card-value.cases-unresolved {
+    color: red;
+    font-weight: 700;
+}
+.cases-card-value.cases-evidence-submitted {
+    color: red;
+    font-weight: 700;
+}
+   
+/* Actions */
+.cases-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 0.5rem;
+    align-items: stretch;
+    justify-items: stretch;
+    width: 100%;
+    /* Remove max-width/min-width for perfect fit */
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+/* Make all action buttons fill the grid cell */
+.cases-btn {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0.3rem 0.7rem;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    min-height: 40px; /* Slightly taller for visual consistency */
+    margin: 0;
+}
+   
+.cases-view {
+    background-color: #2196f3;
+}
+   
+.cases-status {
+    background-color: #ffc107;
+    color: #333;
+}
+
+/* Add a specific style for Mark Unresolved */
+.cases-status.mark-unresolved {
+    background-color: #f44336; /* Red background */
+    color: white;
+}
+   
+.cases-delete {
+    background-color: #f44336;
+}
+   
+.cases-reports {
+    background-color: #4caf50;
+}
+
+.cases-pdf {
+    background-color: #4caf50;
+    color: white;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0.3rem 0.7rem;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    min-height: 40px; /* Slightly taller for visual consistency */
+    margin: 0;
+    text-decoration: none; /* Remove underline for link/button */
+}
+   
+.cases-btn:hover {
+    opacity: 0.8;
+}
+
+.cases-btn.cases-show-report {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.cases-btn.cases-show-report:hover {
+  background-color: #0056b3;
+}
+
+/* Add a specific style for the Under Investigation button */
+.cases-btn.cases-under-investigation {
+  grid-column: 1 / -1; /* Span the full width of the grid */
+  width: 100%;
+  margin-top: 4px;
+  background-color: #1976d2;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* No Data */
+.cases-no-data {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    color: #999;
+}
+   
+/* Modal */
+.cases-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+   
+.cases-modal-content {
+    background: #fff;
+    padding: 2.5rem 2rem 2rem 2rem;
+    border-radius: 16px;
+    max-width: 90%; /* changed from 95vw */
+    width: 600px;   /* changed from 480px */
+    max-height: 90vh; /* changed from 95vh */
+    overflow-y: auto;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+}
+
+.cases-modal-content h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.6rem;
+  text-align: left;
+  letter-spacing: -0.5px;
+}
+
+.cases-modal-content .modal-person-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.2rem;
+  text-align: left;
+}
+
+.cases-modal-content .modal-alarm-info {
+  font-size: 1rem;
+  color: #888;
+  font-weight: 400;
+  margin-bottom: 0.2rem;
+  text-align: left;
+}
+
+.cases-modal-content .modal-status {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  text-align: left;
+}
+
+.cases-modal-content .modal-status.in-progress {
+  color: #ff9800;
+}
+.cases-modal-content .modal-status.resolved {
+  color: #388e3c;
+}
+.cases-modal-content .modal-status.unresolved {
+  color: #d32f2f;
+}
+
+.cases-modal-content .divider-line {
+  width: 100%;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 18px 0 18px 0;
+}
+
+.cases-modal-content .modal-section-label {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.7rem;
+  text-align: left;
+}
+
+.cases-modal-content .modal-info-group {
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.cases-modal-content .modal-info-label {
+  font-weight: 600;
+  color: #222;
+  margin-right: 4px;
+}
+
+.cases-modal-content .modal-info-value {
+  color: #444;
+  font-weight: 400;
+}
+
+.cases-modal-content .case-image {
+  width: 100%;
+  max-width: 220px;
+  border-radius: 10px;
+  height: auto;
+  display: block;
+  margin: 1rem auto 0 auto;
+  border: 1px solid #e0e0e0;
+}
+
+.cases-modal-close {
+  margin-top: 18px;
+  padding: 10px 24px;
+  background-color: #e04f4f;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  align-self: flex-end;
+  transition: background 0.2s;
+}
+.cases-modal-close:hover {
+  background-color: #1d4ed8;
+}
+
+/* --- Reported Sighting Section --- */
+.reported-sighting-label {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.7rem;
+  text-align: left;
+}
+
+.report-sighting-card {
+  background: #e9f1ff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 18px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 90px;
+  justify-content: flex-start;
+  border: 1px solid #dbeafe;
+  margin-bottom: 14px;
+  word-break: break-word;
+  white-space: normal;
+  min-width: 0;
+  width: 100%;
+}
+
+.report-sighting-card .reporter-label {
+  font-weight: 600;
+  color: #002855;
+  margin-right: 4px;
+}
+
+.report-sighting-card .reporter-name {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.report-sighting-card .report-date-label {
+  font-weight: 600;
+  color: #555;
+  margin-right: 4px;
+}
+
+.report-sighting-card .report-date-value {
+  color: #555;
+  font-size: 0.98rem;
+}
+
+.report-sighting-card .view-details-btn {
+  align-self: flex-end;
+  margin-top: 8px;
+  background: #132752;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.report-sighting-card .view-details-btn:hover {
+  background: #1d4ed8;
+}
+
+/* --- Pagination at bottom of modal --- */
+.cases-modal-content .pagination-controls {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Cases Pagination - Profile style */
+.cases-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.cases-pagination button {
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: none;
+  background: #2c2c78;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cases-pagination button:disabled {
+  background: #ccc;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.cases-pagination span {
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .cases-pagination {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  .cases-pagination button {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+  .cases-pagination span {
+    font-size: 12px;
+  }
+
+  .cases-page {
+    margin-left: 80px !important;
+  }
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .cases-modal-content {
+    padding: 1rem;
+    width: 98vw;
+    min-width: 0;
+    max-width: 99vw;
+  }
+  .cases-modal-content h2 {
+    font-size: 1.1rem;
+  }
+  .cases-modal-content .modal-person-name {
+    font-size: 1rem;
+  }
+  .cases-modal-content .case-image {
+    max-width: 100%;
+  }
+}
+
+/* Responsive Design for Smaller Screens */
+   
+/* Sidebar-Aware Page Layout */
+.cases-layout .cases-page {
+      margin-left: 260px;
+      transition: margin-left 0.3s ease;
+    }
+   
+    .cases-layout .cases-page.sidebar-hidden {
+      margin-left: 0;
+    }
+   
+    /* Mobile Adjustments */
+    @media (max-width: 768px) {
+      .sidebar {
+        position: fixed;
+        width: 220px;
+        height: 100vh;
+        left: -220px;
+        z-index: 1000;
+        transition: left 0.3s ease;
+      }
+   
+      .sidebar.show {
+        left: 0;
+      }
+   
+      .cases-page {
+        margin-left: 0 !important;
+      }
+    }
+   
+  /* Enhanced Reports Modal Styling */
+  .reports-modal .report-entry {
+      background-color: #eef6f9;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border-left: 5px solid #2196f3;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+   
+    .report-entry p {
+      margin: 6px 0;
+      color: #333;
+      font-size: 15px;
+    }
+   
+    .report-entry .report-date {
+      font-size: 13px;
+      color: #777;
+      font-style: italic;
+    }
+   
+    .report-entry .report-location {
+      font-weight: 600;
+      color: #444;
+    }
+   
+    .report-entry .report-description {
+      margin-top: 8px;
+      color: #555;
+      line-height: 1.4;
+    }
+   
+    .show-report-btn {
+      padding: 6px 12px;
+      background-color: #007bff;
+      border: none;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+   
+    .show-report-btn:hover {
+      background-color: #0056b3;
+    }
+   
+    .report-details-modal .cases-modal-body p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+   
+    .report-entry {
+      margin-bottom: 15px;
+    }
+   
+    /* View Report Modal Styles */
+  .viewreport-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999; /* Ensure it appears above other elements */
+  }
+   
+   
+  .viewreport-modal-content {
+    background-color: #ffffff;
+    padding: 20px; /* Adjust padding for better spacing */
+    border-radius: 10px;
+    max-width: 90%;
+    width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    text-align: center;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+   
+  .reportmod-title {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 50px; /* Increased size */
+    font-weight: 700; /* Make it bold */
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    width: 100%; /* Ensure it spans the full width */
+    text-align: center; /* Center the text */
+  }
+   
+  .viewreport-modal-content p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #444;
+    text-align: center; /* Center the text */
+    width: 100%; /* Ensure paragraphs span the full width */
+  }
+   
+  .viewreport-modal-content p strong {
+    color: #222;
+  }
+   
+  .viewreport-image-container {
+    margin-top: 20px;
+    text-align: center;
+  }
+   
+  .viewreport-image-container img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+.viewreport-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.viewreport-modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 90%;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: center;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.viewreport-modal-content h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.viewreport-modal-content p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.viewreport-modal-content img.report-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+   
+  /* Responsive tweaks */
+  @media (max-width: 600px) {
+    .viewreport-modal-content {
+      padding: 15px;
+    }
+   
+    .viewreport-modal-content h3 {
+      font-size: 20px;
+    }
+   
+    .viewreport-modal-content p {
+      font-size: 14px;
+    }
+   
+    .viewreport-image-container img {
+      max-width: 100%;
+    }
+  }
+   
+  /* Responsive media queries */
+  @media screen and (max-width: 768px) {
+    .cases-h1 {
+      font-size: 1.5rem;
+    }
+   
+    .cases-modal-content {
+      padding: 1rem;
+    }
+   
+    .cases-btn {
+      flex: 1 1 100%;
+      font-size: 0.85rem;
+    }
+   
+    .cases-filter-search {
+      flex-direction: column;
+      align-items: center;
+    }
+   
+    .cases-select,
+    .cases-search {
+      width: 100%;
+    }
+  }
+   
+  .pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.pagination-controls span {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.pagination-controls button {
+  background: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  padding: 5px 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.pagination-controls button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.pagination-controls button:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* Modal Header Styles */
+.modal-header-top {
+  display: none !important;
+}
+
+/* Optional: add a border below the sticky header for clarity */
+.modal-header-top {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-header-title-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.modal-title-large {
+  font-size: 2.1rem;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 0;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.modal-person-name {
+  font-weight: 700;
+  color: #222;
+}
+
+.modal-info-group {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.modal-header-info {
+  margin-top: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.alarm-id,
+.datetime-reported {
+  font-size: 1rem;
+  color: #888;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Divider */
+.divider-line {
+  width: 100%;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 0 0 8px 0; /* Remove top margin, reduce bottom margin */
+}
+
+/* Reported Sighting Section */
+.report-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 12px; /* Reduce margin */
+  margin-top: 0;       /* Remove any top margin */
+}
+
+.reported-sighting-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.report-view-toggle {
+  display: flex;
+  gap: 10px;
+}
+
+.toggle-icon {
+  cursor: pointer;
+  font-size: 1.7rem;
+  color: #888;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+.toggle-icon.active {
+  background: #002855;
+  color: #fff;
+}
+
+/* Report Container Grid/List */
+.report-container.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.report-container.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+/* Report Card Styles */
+.report-card {
+  background: #e9f1ff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 18px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 120px;
+  justify-content: flex-start;
+  border: 1px solid #dbeafe;
+  word-break: break-word;
+  white-space: normal;
+  min-width: 0;
+  width: 100%;
+}
+
+.report-card.grid {
+  width: 100%;
+  margin: 0;
+  /* Remove any grid-specific styles to match list view */
+  /* No extra styles needed, handled by parent */
+}
+
+.report-card-list {
+  width: 100%;
+  padding-left: 45px; /* Move cards further to the right */
+}
+
+/* Reporter Info Styles */
+.reporter-info {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #222;
+}
+.reporter-label {
+  font-weight: 600;
+  color: #002855;
+}
+.reporter-name {
+  display: block;
+  word-break: break-word;
+  white-space: normal;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  width: 100%;
+  text-align: left;
+}
+
+/* Date and Time Reported */
+.report-date-row {
+  font-size: 0.98rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+.report-date-label {
+  font-weight: 600;
+}
+.report-date-value {
+  font-weight: 400;
+}
+
+/* Report Button */
+.report-btn {
+  align-self: flex-end;
+  margin-top: auto;
+  background: #132752;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.report-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Card header for mobile */
+.cases-card-header {
+  display: none;
+  background: #002855;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px 8px 0 0;
+  padding: 10px 16px;
+  font-size: 13px;
+  margin-bottom: 0;
+  justify-content: space-between;
+  gap: 8px;
+}
+.cases-card-header-item {
+  flex: 1;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+/* Card view for mobile */
+.cases-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  margin-top: 10px;
+  padding-left: 32px; /* Move cards to the right */
+}
+
+.cases-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 18px 16px 16px 48px; /* Increase left padding for more shift */
+  border: 1px solid #dbeafe;
+  word-break: break-word;
+  white-space: normal;
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cases-card-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 4px;
+  gap: 10px;
+  justify-content: flex-start; /* Align left */
+}
+
+.cases-card-label {
+  font-weight: 600;
+  color: #002855;
+  min-width: 120px;
+  font-size: 0.98rem;
+  text-align: left;
+}
+
+.cases-card-value {
+  font-size: 1rem;
+  color: #222;
+  font-weight: 500;
+  flex: 1;
+  word-break: break-word;
+  text-align: left;
+}
+
+/* Align actions horizontally and center them */
+.cases-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Align left */
+  align-items: center;
+}
+
+/* PDF row alignment */
+.cases-card-row:last-child {
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+/* Hide table, show card header and card view on mobile */
+@media (max-width: 768px) {
+  .cases-table {
+    display: none !important;
+  }
+  .cases-card-list {
+    display: flex;
+  }
+  .cases-card-header {
+    display: flex;
+  }
+}
+  
+/* Add/adjust for ArchivedMPAS modal consistency */
+.ui-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ui-modal {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 90%;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: center;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ui-close-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.ui-close-btn:hover {
+  background-color: #a71d2a;
+}
+
+/* ArchivedMPAS Modal Styles (unique, to avoid conflict with Cases modal) */
+.archived-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.archived-modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 90%;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: center;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Use a different font-size or style if needed */
+}
+
+.archived-close-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.archived-close-btn:hover {
+  background-color: #a71d2a;
+}
+
+/* ArchivedMPAS View Button Style (consistent with cases-view) */
+.archived-view-btn {
+  padding: 0.3rem 0.7rem;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 32px;
+  background-color: #2196f3;
+  font-family: inherit;
+}
+
+.archived-view-btn:hover {
+  opacity: 0.8;
+}
+
+.cases-view-btn {
+  background-color: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 32px;
+  font-family: inherit;
+}
+.cases-view-btn:hover {
+  opacity: 0.8;
+}
+
+/* Pagination Styles */
+.small-pagination button,
+.small-pagination span {
+  font-size: 0.95rem;
+  padding: 2px 12px;
+  margin: 0 2px;
+  border-radius: 4px;
+  border: 1px solid #d3d3d3;
+  background: #f8f9fa;
+  min-width: 0;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+.small-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.small-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cases-actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove margin between buttons inside the grid */
+.cases-actions-grid .cases-btn {
+  margin: 0;
+}
+
+/* Update the border-radius to apply only to the "ALARM ID" and "PDF COPY" columns */
+.cases-table {
+    border-radius: 0; /* Remove general border-radius */
+    overflow: hidden; /* Ensure content stays within rounded corners */
+}
+
+.cases-table th:first-child {
+    border-radius: 8px 0 0 0; /* Restore rounded top-left corner for ALARM ID */
+}
+
+.cases-table th:last-child {
+    border-radius: 0 8px 0 0; /* Restore rounded top-right corner for PDF COPY */
+}
+
+.cases-table th:nth-child(2),
+.cases-table th:nth-child(3),
+.cases-table th:nth-child(4),
+.cases-table th:nth-child(5) {
+    border-radius: 0; /* Ensure no border-radius for these columns */
+}

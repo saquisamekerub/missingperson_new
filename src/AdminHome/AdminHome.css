@@ -1,0 +1,421 @@
+/* General Styles */
+.admin-page {
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+.admin-dashboard {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 28px; /* Slightly larger for better visibility */
+  font-weight: 600;
+  margin-top: 40px;
+  margin-bottom: 35px;
+}
+
+/* Stats Section */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+  gap: 20px;
+  align-items: stretch; /* Ensures all child elements stretch to the same height */
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  display: flex; /* Use flexbox for internal alignment */
+  flex-direction: column;
+  justify-content: space-between; /* Ensures content is evenly spaced */
+  background: #ffffff;
+  padding: 30px; /* Increased padding for better spacing */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-box h2,
+.stat-box p {
+  margin: 0; /* Remove default margins to avoid misalignment */
+}
+
+.stat-box h2 {
+  color: #007bff;
+  font-size: 18px; /* Slightly larger font size */
+  font-weight: 500;
+  margin-bottom: 10px; /* Increased spacing */
+}
+
+.stat-box p {
+  font-size: 24px; /* Slightly larger font size */
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.stat-box.clickable {
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(0, 123, 255, 0.12);
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.stat-box.clickable:hover {
+  background: #e3f0ff;
+  transform: scale(1.04);
+  box-shadow: 0 12px 24px rgba(0, 123, 255, 0.18);
+}
+
+.stat-box.clickable:active {
+  background: #cce4ff;
+  transform: scale(0.98);
+}
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+  .admin-page {
+    margin-left: 40px !important;
+    margin-right: 16px !important;
+    padding-left: 28px;
+    padding-right: 18px;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.04);
+    border-radius: 10px;
+    background: #f8fafc;
+  }
+  .stats-container,
+  .analytics-charts {
+    margin-left: 32px;
+    margin-right: 12px;
+  }
+  .stats-container {
+    grid-template-columns: 1fr; /* Stack stats vertically */
+    gap: 16px;
+    width: 100%;
+  }
+
+  .stat-box {
+    padding: 16px; /* Reduce padding */
+    font-size: 16px;
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    margin-right: 6px;
+    margin-left: 12px;
+  }
+
+  .stat-box h2 {
+    font-size: 16px;
+  }
+
+  .stat-box p {
+    font-size: 19px;
+  }
+
+  .analytics-charts {
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    align-items: stretch;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .analytics-chart-box {
+    width: 100%;
+    min-width: 0;
+    height: 220px;
+    padding: 14px;
+    margin-bottom: 0;
+    margin-right: 8px;
+    margin-left: 12px;
+  }
+
+  .chart-wrapper {
+    height: 120px;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .admin-dashboard {
+    font-size: 21px;
+    margin-top: 22px;
+    margin-bottom: 20px;
+    margin-left: 12px;
+  }
+
+  .print-button-stats-pdf-btn {
+    padding: 10px 14px;
+    font-size: 14px;
+    width: 100%;
+    margin-top: 12px;
+    margin-right: 8px;
+    margin-left: 12px;
+  }
+}
+
+/* Extra Features */
+.extra-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.feature-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+}
+
+.feature-box h2 {
+  font-size: 14px;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Charts Section */
+.charts-container {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Ensures vertical alignment */
+  margin-top: 30px;
+}
+
+.chart-box {
+  display: flex; /* Use flexbox for internal alignment */
+  flex-direction: column;
+  justify-content: center; /* Centers content vertically */
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  width: 420px;
+  text-align: center;
+}
+
+/* Analytics Charts */
+.analytics-charts {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Changed from center to flex-start */
+  margin-left: 40px; /* Added left margin to shift charts right */
+}
+
+.analytics-chart-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  width: 350px;
+  height: 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: 20px; /* Added left margin to shift each chart box right */
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 220px;
+  position: relative;
+}
+
+/* REMOVE Sidebar toggle icon styles */
+.sidebar-toggle-icon {
+  position: fixed;
+  top: 50%;
+  left: 240px; /* Adjusted for narrower sidebar */
+  transform: translateY(-50%);
+  width: 35px; /* Adjusted width */
+  height: 70px; /* Adjusted height */
+  background-color: #00264d;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: left 0.3s ease;
+  z-index: 999;
+}
+
+.sidebar-toggle-icon.closed {
+  left: 0;
+}
+
+.chevron {
+  pointer-events: none;
+}
+
+/* Adjust main content shift on sidebar collapse */
+.admin-page {
+  transition: margin-left 0.3s ease;
+}
+
+.admin-layout .admin-page {
+  margin-left: 240px; /* Adjusted for narrower sidebar */
+}
+
+.admin-layout .admin-page.sidebar-hidden {
+  margin-left: 0;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    width: 220px;
+    height: 100vh;
+    left: -220px; /* hidden by default */
+    z-index: 1000;
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.show {
+    left: 0; /* slide in when shown */
+  }
+
+  .admin-page {
+    margin-left: 0 !important; /* prevent shifting on mobile */
+  }
+
+  /* REMOVE media queries for sidebar toggle icon */
+  .sidebar-toggle-icon {
+    position: fixed;
+    top: 50%;
+    left: 240px; /* Adjusted for narrower sidebar */
+    transform: translateY(-50%);
+    width: 35px; /* Adjusted width */
+    height: 70px; /* Adjusted height */
+    background-color: #00264d;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: left 0.3s ease;
+    z-index: 1100; /* HIGHER than sidebar (1000) */
+  }
+
+  .sidebar-toggle-icon.closed {
+    left: 0;
+  }
+
+  /* Mobile override */
+  @media (max-width: 768px) {
+    .sidebar-toggle-icon {
+      left: 220px; /* adjust if needed */
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 80px;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .sidebar-toggle-icon.closed {
+      left: 0;
+    }
+  }
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact; /* Ensure colors are printed */
+  }
+  .admin-layout {
+    display: block; /* Ensure layout is adjusted for print */
+  }
+  .print-button, .sidebar-toggle-icon {
+    display: none; /* Hide buttons during print */
+  }
+}
+
+.print-button-stats-pdf-btn{
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 60px; /* Added left margin to shift button right */
+}
+    
+  
+
+  /* Mobile override */
+  @media (max-width: 768px) {
+    .sidebar-toggle-icon {
+      left: 220px; /* adjust if needed */
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 80px;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .sidebar-toggle-icon.closed {
+      left: 0;
+    }
+  }
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact; /* Ensure colors are printed */
+  }
+  .admin-layout {
+    display: block; /* Ensure layout is adjusted for print */
+  }
+  .print-button, .sidebar-toggle-icon {
+    display: none; /* Hide buttons during print */
+  }
+}
+
+.print-button-stats-pdf-btn{
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 60px; /* Added left margin to shift button right */
+}

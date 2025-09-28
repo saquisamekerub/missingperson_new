@@ -1,0 +1,138 @@
+.messenger-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+  }
+ 
+  .messenger-bubble {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+ 
+  .messenger-chatbox {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 300px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1px solid #ccc;
+  }
+ 
+  .chat-header {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+  }
+ 
+  .chat-body {
+    padding: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+ 
+  .message {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+ 
+  .message.sent {
+    background-color: #007bff;
+    color: white;
+    align-self: flex-end;
+  }
+ 
+  .message.received {
+    background-color: #f1f1f1;
+    color: #333;
+    align-self: flex-start;
+  }
+ 
+  .chat-footer {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+  }
+ 
+  .chat-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    margin-right: 10px;
+  }
+ 
+  .send-button {
+    background-color: #007bff;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+  }
+ 
+  .send-button i {
+    font-size: 18px;
+  }
+ 
+  .faq-section {
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    background-color: #f9f9f9;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+ 
+  .faq-item {
+    cursor: pointer;
+    color: #007bff;
+    margin: 5px 0;
+    font-size: 14px;
+  }
+ 
+  .faq-item:hover {
+    text-decoration: underline;
+  }
+ 
+  .faq-item strong {
+    display: inline-block;
+    font-weight: bold;
+  }
+ 
+  .messenger-chatbox .chat-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+ 
+  .messenger-chatbox .faq-item {
+    font-size: 14px;
+    color: #007bff;
+  }
+ 
+  .messenger-chatbox .faq-item:hover {
+    text-decoration: underline;
+  }
+ 
+  .messenger-chatbox .faq-item.active {
+    font-weight: bold;
+    color: #0056b3;
+  }
+ 

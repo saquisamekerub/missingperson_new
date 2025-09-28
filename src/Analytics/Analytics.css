@@ -1,0 +1,92 @@
+/* Import a Sleek Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+.analytics-container {
+    margin-left: 260px; /* Ensures content is not hidden behind sidebar */
+    padding: 20px;
+    background: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    font-family: 'Poppins', sans-serif;
+}
+
+.analytics-title {
+    text-align: center;
+    color:  #00264d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Stats Section */
+.analytics-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.analytics-stat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.analytics-stat-box h2 {
+    color: #007bff;
+    font-size: 18px;
+}
+
+.analytics-stat-box p {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: #333;
+}
+
+/* Charts Section */
+.analytics-charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.analytics-chart-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Recent Activity Section */
+.analytics-recent-activity {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.analytics-recent-activity h2 {
+    color: #007bff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.analytics-recent-activity ul {
+    list-style: none;
+    padding: 0;
+}
+
+.analytics-recent-activity li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.analytics-recent-activity li:last-child {
+    border-bottom: none;
+}

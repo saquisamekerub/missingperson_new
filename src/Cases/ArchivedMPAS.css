@@ -1,0 +1,397 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body, html {
+  font-family: 'Poppins', sans-serif;
+}
+
+.incidentreport-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%; /* Added to ensure full width for centering */
+}
+
+.incidentreport-pagination button {
+  background: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  padding: 5px 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.incidentreport-pagination button:disabled {
+  background: #e9ecef;
+  color: #6c757d;
+  border: 1px solid #ced4da;
+  cursor: not-allowed;
+}
+
+.incidentreport-pagination button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.incidentreport-pagination span {
+  color: #343a40;
+}
+
+.cases-table-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+
+.cases-table {
+  width: 95%;
+  margin: 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cases-table th,
+.cases-table td {
+  text-align: center;
+  padding: 14px 8px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.cases-table th {
+  background: #002b53;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  border-bottom: 2px solid #002b53;
+}
+
+.cases-table tr:last-child td {
+  border-bottom: none;
+}
+
+.cases-no-data {
+  text-align: center;
+  color: #888;
+  font-size: 18px;
+  padding: 32px 0;
+}
+
+.cases-resolved {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.cases-unresolved {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.cases-pending {
+  color: #ffc107;
+  font-weight: 600;
+}
+
+.cases-btn.cases-reports {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.cases-btn.cases-reports:hover {
+  background: #0056b3;
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 30px 0 0 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.pagination-controls button {
+  background: #fff;
+  color: #007bff;
+  border: 2px solid #007bff;
+  border-radius: 6px;
+  padding: 7px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.pagination-controls button:disabled {
+  background: #e9ecef;
+  color: #6c757d;
+  border: 2px solid #ced4da;
+  cursor: not-allowed;
+}
+
+.pagination-controls button:not(:disabled):hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.ui-title {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #002b53;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cases-filter-search-horizontal {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  margin-right: 2.5%;
+}
+
+.cases-select,
+.cases-search {
+  padding: 7px 12px;
+  border-radius: 4px;
+  border: 1px solid #ced4da;
+  font-size: 15px;
+}
+
+.cases-select {
+  min-width: 180px;
+}
+
+.cases-search {
+  min-width: 220px;
+}
+
+/* ArchivedMPAS Pagination - Profile style */
+.ArchivedMPAS-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* Ensure full width for centering */
+  margin-top: 20px;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+/* ArchivedMPAS Mobile Card Layout */
+.archived-mpas-card-list {
+  display: none; /* Default: hidden on desktop */
+}
+
+.archived-mpas-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  max-width: 420px;
+}
+
+.archived-mpas-card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.archived-mpas-card-label {
+  font-weight: 600;
+  color: #002b53;
+  font-size: 15px;
+}
+
+.archived-mpas-card-value {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+.archived-mpas-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.archived-mpas-no-data {
+  text-align: center;
+  color: #888;
+  font-size: 1.1rem;
+  margin-top: 24px;
+}
+
+.archived-mpas-resolved {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.archived-mpas-unresolved {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.archived-mpas-pending {
+  color: #ffc107;
+  font-weight: 600;
+}
+
+/* Change these classes: */
+.archived-mpas-view-btn,
+.archived-mpas-lifting-btn {
+  min-width: 120px;
+  display: inline-block;
+  text-align: center;
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+.archived-mpas-view-btn {
+  background: #0056b3;      /* Unified blue color */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 0;
+  transition: background 0.2s;
+}
+
+.archived-mpas-view-btn:hover {
+  background: #003d80;      /* Slightly darker blue for hover */
+}
+.archived-mpas-lifting-btn organized {
+  background: #ffc107;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 8px;
+  transition: background 0.2s;
+}
+
+.archived-mpas-lifting-btn {
+  background: #ffc107;      /* Changed from green to yellow */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 8px;
+  transition: background 0.2s;
+}
+
+.archived-mpas-lifting-btn:hover {
+  background: #e0a800;      /* Slightly darker yellow for hover */
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .ArchivedMPAS-pagination {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  .ArchivedMPAS-pagination button {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+  .ArchivedMPAS-pagination span {
+    font-size: 12px;
+  }
+  .cases-table {
+    display: none;
+  }
+  .archived-mpas-card-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto !important;
+    gap: 18px; /* Add gap between cards */
+  }
+  .archived-mpas-card {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto !important;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .archived-mpas-card-row {
+    display: flex;
+    justify-content: flex-start; /* Align content to left */
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0;
+  }
+  .archived-mpas-card-label {
+    font-weight: 600;
+    color: #002b53;
+    font-size: 15px;
+    min-width: 120px;
+  }
+  .archived-mpas-card-value {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    word-break: break-word;
+  }
+  .archived-mpas-card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center; /* Center buttons horizontally */
+    width: 100%;
+    margin-top: 8px;
+  }
+  .archived-mpas-view-btn,
+  .archived-mpas-lifting-btn {
+    width: 100%;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-bottom: 0;
+    padding: 12px 0;
+    min-width: unset;
+  }
+}

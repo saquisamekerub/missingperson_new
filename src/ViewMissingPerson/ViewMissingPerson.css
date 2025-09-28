@@ -1,0 +1,578 @@
+/* Button Click Effect */
+.view-filter-btn:active,
+.view-submit-tip-btn:active {
+  transform: scale(0.95);
+}
+
+/* Card Click Effect */
+.view-card:active {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Modal Slide-In Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-modal-content {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+/* Filter Input Focus Effect */
+.view-filter-container input:focus {
+  animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 8px rgba(0, 80, 158, 0.3); }
+  50% { box-shadow: 0 0 12px rgba(0, 80, 158, 0.5); }
+  100% { box-shadow: 0 0 8px rgba(0, 80, 158, 0.3); }
+}
+
+
+/* Container */
+.view-container {
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px; /* Adjust based on Navbar height */
+}
+
+.view-container {
+  animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Page Title */
+.view-title {
+  font-size: 28px;
+  font-weight: bold;
+  color:  #00264d;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+/* Filters */
+.view-filter-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.view-filter-container input {
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  width: 220px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.view-filter-container input:focus {
+  border-color: #00509e;
+  box-shadow: 0px 0px 8px rgba(0, 80, 158, 0.3);
+}
+
+.view-filter-btn {
+  background-color:  #00264d;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.view-filter-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.view-filter-btn,
+.view-submit-tip-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.view-filter-btn:hover,
+.view-submit-tip-btn:hover {
+  box-shadow: 0px 4px 12px rgba(0, 123, 255, 0.5);
+}
+
+/* Sorting */
+.view-sort-container {
+  margin-bottom: 25px;
+  width: 200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.view-sort-container label {
+  font-weight: bold;
+  margin-right: 12px;
+  font-size: 14px;
+}
+
+/* Glowing Focus Effect on Inputs */
+.view-filter-container input:focus,
+.view-sort-container select:focus {
+  animation: glowInput 0.5s ease-in-out;
+}
+
+@keyframes glowInput {
+  0% { box-shadow: 0 0 8px rgba(0, 80, 158, 0.3); }
+  50% { box-shadow: 0 0 12px rgba(0, 80, 158, 0.5); }
+  100% { box-shadow: 0 0 8px rgba(0, 80, 158, 0.3); }
+}
+
+
+.view-sort-container select {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.view-sort-container select:focus {
+  border-color: #00509e;
+}
+
+/* Grid Layout */
+.view-grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  grid-auto-flow: row; /* Ensure row-wise filling */
+}
+
+/* Person Card */
+.view-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: slideIn 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Modal Slide-In Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-modal-content {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.view-card:hover::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 10%, transparent 80%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.view-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.view-card:hover::before {
+  opacity: 1;
+}
+
+.view-person-img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.view-person-name {
+  font-weight: bold;
+  color: #002f6c;
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+/* Modal */
+.view-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.view-modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 450px;
+  position: relative;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+  animation: modalScale 0.3s ease-in-out;
+}
+
+@keyframes modalScale {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.view-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.view-close-btn:hover {
+  color: red;
+}
+
+.view-modal-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.view-modal-person-name {
+  font-size: 24px;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #002f6c;
+}
+
+.view-modal-detail {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #444;
+}
+
+/* Submit Tip Button */
+.view-submit-tip-btn {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 18px;
+  transition: background-color 0.3s, transform 0.2s;
+  display: inline-block; /* Ensure the button is displayed */  
+  margin: 20px auto; /* Center the button horizontally */
+  z-index: 1001; /* Ensure it is above other elements */
+}
+
+
+.view-submit-tip-btn:hover {
+  background-color: #e64a19;
+  transform: scale(1.05);
+}
+
+.view-filter-btn:active,
+.view-submit-tip-btn:active {
+  transform: scale(0.95);
+}
+
+/* Ensure the popup overlay is above all other elements */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensure it is above other elements */
+}
+
+/* Updated colors for better contrast and readability */
+.popup-content {
+  background: #f9f9f9; /* Light background for better readability */
+  color: #333; /* Dark text for contrast */
+  max-width: 450px; /* Adjusted size to match the provided example */
+  padding: 25px; /* Maintain balanced padding */
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+  animation: modalScale 0.3s ease-in-out;
+  max-height: 80vh; /* Prevents modal from growing too tall */
+  overflow-y: auto; /* Adds scroll if content overflows */
+  padding-right: 10px; /* Adds space to the right for scroll */
+  
+}
+
+.popup-content p {
+  font-size: 14px; /* Reduce font size for details */
+  line-height: 1.4;
+  margin: 6px 0;
+}   
+
+/* Ensure the image inside the popup is appropriately sized */
+.popup-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Add a close button style */
+.popup-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #555; /* Neutral color for close button */
+  transition: color 0.3s;
+}
+
+.popup-close-btn:hover {
+  color: #d9534f; /* Red color on hover for better visibility */
+}
+
+@keyframes modalScale {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Toggle Description Button */
+.toggle-description-btn {
+  background-color: #00509e; /* Blue button background */
+  color: white; /* White text for contrast */
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toggle-description-btn:hover {
+  background-color: #003f7f; /* Darker blue on hover */
+}
+
+/* Pagination */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.pagination-btn {
+  background-color: #00509e;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.pagination-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: #003f7f;
+}
+
+.pagination-info {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Add styles for the details table in the popup */
+.popup-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  table-layout: fixed; /* Ensures cells have fixed width */
+}
+
+.popup-content td {
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  font-size: 14px;
+  vertical-align: top;
+  word-wrap: break-word; /* Allows text to wrap within the cell */
+  white-space: normal; /* Ensures long text wraps instead of overflowing */
+}
+
+.popup-content tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.popup-content tr:hover {
+  background-color: #e6f0fa;
+}
+
+.popup-content td:first-child {
+  font-weight: bold;
+  color: #00264d;
+  width: 40%;
+}
+
+/* Popup Button Row for consistent spacing */
+.popup-btn-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 24px 0 0 0;
+}
+
+/* Remove extra margin from buttons inside popup-btn-row */
+.popup-btn-row .toggle-description-btn,
+.popup-btn-row .view-submit-tip-btn {
+  margin: 0;
+}
+
+/* ViewMissingPerson Pagination - Profile style */
+.ViewMissingPerson-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.ViewMissingPerson-pagination button {
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: none;
+  background: #2c2c78;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.ViewMissingPerson-pagination button:disabled {
+  background: #ccc;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.ViewMissingPerson-pagination span {
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .ViewMissingPerson-pagination {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  .ViewMissingPerson-pagination button {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+  .ViewMissingPerson-pagination span {
+    font-size: 12px;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .view-filter-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .view-filter-container input {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .view-grid-container {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  
+  .view-modal-content {
+    max-width: 90%;
+  }
+}
+

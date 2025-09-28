@@ -1,0 +1,573 @@
+/* General Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+  height: 100%;
+}
+ 
+/* Container Styling */
+.signup-page-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom right, #001F54, #4A90E2);
+  overflow: hidden; /* Prevent scrollbars */
+}
+ 
+/* Card Styling */
+.signup-form-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 550px; /* Smaller max width */
+  margin: 40px 0;   /* Add top and bottom margin */
+  padding: 20px 24px; /* Less padding */
+  transform: none; /* Remove scaling */
+  box-sizing: border-box;
+}
+ 
+.signup-title {
+  font-size: 26px; /* Slightly smaller title */
+  font-weight: 700;
+  color: #001F54;
+  margin-bottom: 25px; /* Reduced margin */
+}
+ 
+/* Smaller Input Fields Styling */
+.signup-input {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  height: 45px; /* Smaller height for input fields */
+  font-size: 16px; /* Smaller font size */
+  padding: 0 12px; /* Adjusted padding */
+  width: 100%;
+}
+ 
+.signup-input::placeholder {
+  color: #aaa;
+  font-size: 14px; /* Reduced placeholder font size */
+  text-overflow: ellipsis; /* Truncate text with ellipsis if it overflows */
+  white-space: nowrap; /* Prevent placeholder text from wrapping */
+  overflow: hidden; /* Hide any overflowing text */
+}
+ 
+/* Button Styling */
+.signup-btn {
+  background: linear-gradient(to right, #001F54, #4169E1);
+  border: none;
+  height: 50px; /* Reduced button height */
+  font-weight: bold;
+  font-size: 18px; /* Slightly smaller font size */
+  width: calc(100% - 20px); /* Adjust width to prevent overlap */
+  margin: 0px auto 0; /* Center the button and add top margin */
+  transition: 0.3s ease;
+  border-radius: 8px;
+}
+ 
+.signup-btn:hover {
+  background: linear-gradient(to right, #4169E1, #001F54);
+}
+ 
+/* Terms & Conditions */
+.signup-check-group {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  margin-left: 0; /* Remove left margin for better alignment */
+  text-align: left; /* Align the checkbox and label to the left */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+ 
+.signup-check-group .signup-check-label {
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+  white-space: normal;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.terms-link {
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+ 
+.signup-check-input {
+  margin-right: 8px;
+  margin-left: 0;
+  transform: scale(1.1);
+}
+ 
+/* Footer Text */
+.signup-footer-text a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+  margin-top: 20px;
+}
+ 
+.signup-footer-text a:hover {
+  text-decoration: none;
+}
+ 
+.signup-row {
+  display: flex;
+  flex-direction: column; /* Stack fields vertically for single-field rows */
+  gap: 0; /* Remove gap for single-field rows */
+  margin-bottom: 20px;
+  width: 100%;
+}
+ 
+.signup-row label,
+.signup-birthdate-age-gender-row label,
+.signup-email-row label,
+.signup-phone-row label,
+.signup-passwords-row label {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.signup-row .signup-input {
+  width: 100%;
+}
+ 
+.signup-row .form-control {
+  flex: 1;
+}
+ 
+.signup-input::placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+ 
+/* Modal Styling */
+.terms-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+ 
+.terms-modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+ 
+/* Custom Close Button Gradient for Modal */
+.terms-modal-content .btn-secondary {
+  background: linear-gradient(to right, #001F54, #4169E1);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.terms-modal-content .btn-secondary:hover {
+  background: linear-gradient(to right, #4169E1, #001F54);
+  color: #fff;
+}
+
+/* Label Styling */
+.signup-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #001F54;
+  position: absolute;
+  top: -10px; /* Adjust the distance of the label from the top of the text field */
+  left: 12px; /* Ensure the label aligns with the left edge of the input field */
+  background-color: white; /* Optional: Make label's background match form input */
+  padding: 0 5px; /* Add padding to make the label look better */
+  transition: all 0.2s ease-in-out; /* Optional: smooth transition if needed */
+}
+ 
+.signup-row {
+  position: relative; /* Needed for absolute positioning of the label */
+  margin-bottom: 20px; /* Reduced space between rows */
+}
+ 
+.signup-input {
+  padding-top: 18px; /* Provide enough space for the label to appear above */
+}
+ 
+/* New Class for Birthdate and Age Row */
+.signup-birthdate-age-row .signup-input {
+  width: 200px; /* Adjust the width as needed for each input */
+}
+ 
+/* Optional: If you want to adjust the gap between the fields */
+.signup-birthdate-age-row {
+  display: flex;
+  gap: 10px; /* Adjust gap between the date and age inputs */
+}
+
+/* New Class for Birthdate, Age, and Gender Row */
+.signup-birthdate-age-gender-row {
+  display: flex;
+  gap: 10px; /* Adjust gap between the fields */
+  width: 100%; /* Match the width of .signup-row */
+}
+
+.signup-birthdate-age-gender-row .signup-input,
+.signup-birthdate-age-gender-row .signup-select {
+  width: 100%; /* Let them fill available space */
+}
+
+/* Add arrow for gender select */
+.signup-select {
+  appearance: none; /* Remove default dropdown styling */
+  background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="gray"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right 10px center;
+  background-size: 12px 12px; /* Adjust arrow size */
+  padding-right: 30px; /* Add space for the arrow */
+  font-size: 16px; /* Match input font size */
+  font-family: 'Arial', sans-serif; /* Match input font family */
+  height: 45px; /* Match input height */
+  border-radius: 8px; /* Match input border radius */
+  border: 1px solid #ced4da; /* Match input border */
+  padding: 0 12px; /* Match input padding */
+  width: 100%; /* Ensure it spans the same width as input fields */
+  box-sizing: border-box; /* Ensure padding doesn't affect width */
+  color: #000; /* Match input text color */
+}
+
+.signup-select:focus {
+  outline: none; /* Remove default focus outline */
+  border-color: #4169E1; /* Add a custom focus border color */
+  box-shadow: 0 0 5px rgba(65, 105, 225, 0.5); /* Add a subtle focus shadow */
+}
+
+.signup-select:invalid {
+  color: gray; /* Placeholder color */
+}
+
+/* New Class for Email Row */
+.signup-email-row .signup-input {
+  width: 100%; /* Remove fixed width */
+}
+ 
+/* New Class for Password Row */
+.signup-passwords-row .signup-input {
+  width: 100%; /* Remove fixed width */
+  margin-right: 0; /* Remove right margin */
+}
+ 
+.signup-passwords-row label {
+  display: inline-block;
+  width: 100%; /* Ensures labels align next to each other */
+}
+
+/* New Class for Phone Number Row */
+.signup-phone-row .signup-input {
+  width: 100%; /* Remove fixed width */
+}
+
+/* Phone Number Input Group */
+.signup-phone-input-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.signup-phone-prefix {
+  background: #f8f9fa;
+  border: 1px solid #d1d5db;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  padding: 0.75em 1em;
+  font-size: 1em;
+  color: #222;
+  height: 45px;
+  display: flex;
+  align-items: center;
+}
+
+.signup-phone-input-group input.signup-input {
+  border-radius: 0 8px 8px 0;
+  border-left: none;
+  height: 45px;
+  width: 100%;
+  padding-left: 40px;
+  padding-top: 6px;
+  padding-bottom: 2px;
+}
+
+/* Progress Bar Styling */
+.signup-progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+}
+
+.signup-progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.signup-progress-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  color: #bdbdbd;
+  border: 2px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 15px;
+  transition: background 0.3s, color 0.3s, border 0.3s;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+.signup-progress-circle.completed {
+  background: #8bc34a;
+  color: #fff;
+  border: 2px solid #8bc34a;
+}
+
+.signup-progress-circle.active {
+  background: #4285f4;
+  color: #fff;
+  border: 2px solid #4285f4;
+}
+
+.signup-progress-circle.completed span {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-progress-label {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #bdbdbd;
+  text-align: center;
+  min-width: 70px;
+}
+
+.signup-progress-label.completed {
+  color: #8bc34a;
+  font-weight: bold;
+}
+
+.signup-progress-label.active {
+  color: #4285f4;
+  font-weight: bold;
+}
+
+.signup-progress-line {
+  flex: 1;
+  height: 3px;
+  background: #e0e0e0;
+  margin: 0 -13px; /* half of circle width to overlap */
+  border-radius: 2px;
+  position: relative;
+  z-index: 1;
+  top: 0;
+  transition: background 0.3s;
+}
+
+.signup-progress-line.filled {
+  background: #8bc34a;
+}
+
+/* Modal Styling for new terms modal */
+.sign-newterms-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.sign-newterms-modal-content {
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  position: relative;
+}
+
+.sign-newterms-modal-content h4 {
+  font-size: 22px;
+  color: #001F54;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.sign-newterms-modal-content ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.sign-newterms-modal-content li {
+  margin-bottom: 12px;
+}
+
+.sign-newterms-modal-content p {
+  margin-bottom: 15px;
+}
+
+.sign-newterms-modal-content .btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  background-color: #001F54;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.sign-newterms-modal-content .btn:hover {
+  background-color: #4169E1;
+}
+
+/* Enhanced Responsive Design for Mobile Devices */
+@media (max-width: 768px) {
+  .signup-form-card {
+    width: 98%;
+    max-width: 98vw;
+    margin: 20px 0;
+    padding: 10px 6px;
+  }
+
+  .signup-row,
+  .signup-birthdate-age-gender-row,
+  .signup-email-row,
+  .signup-phone-row,
+  .signup-passwords-row {
+    flex-direction: column; /* Stack inputs vertically */
+    gap: 8px; /* Reduce gap between inputs */
+    width: 100%; /* Ensure full width */
+  }
+
+  .signup-passwords-row label {
+    width: 100%; /* Ensure labels span full width */
+  }
+
+  .signup-row .signup-input,
+  .signup-birthdate-age-gender-row .signup-input,
+  .signup-birthdate-age-gender-row .signup-select,
+  .signup-email-row .signup-input,
+  .signup-phone-row .signup-input,
+  .signup-passwords-row .signup-input {
+    width: 100%; /* Full width for inputs */
+  }
+
+  .signup-btn {
+    margin-left: 0; /* Remove left margin */
+    width: 100%; /* Ensure button spans full width */
+  }
+
+  .signup-check-group {
+    margin-left: 0; /* Remove left margin */
+    text-align: left; /* Align text to the left */
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .signup-check-label {
+    font-size: 13px;
+    white-space: normal;
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .signup-title {
+    font-size: 20px; /* Adjust title size for smaller screens */
+  }
+
+  .terms-modal-content {
+    width: 90%; /* Adjust modal width for smaller screens */
+    max-height: 70vh; /* Reduce modal height */
+  }
+}
+
+/* Icon Input Group Styling */
+.signup-input-icon-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.signup-input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.signup-input-icon-group .signup-input,
+.signup-input-icon-group .signup-select {
+  padding-left: 40px;
+}
+
+.signup-input-icon-group .signup-input-icon span {
+  font-weight: bold;
+  color: #4A90E2;
+  font-size: 1em;
+  letter-spacing: 1px;
+}
+

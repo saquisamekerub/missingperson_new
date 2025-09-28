@@ -1,0 +1,238 @@
+.id-container {
+    padding: 2rem;
+    font-family: 'Arial', sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    display: flex;            /* Added to enable flexbox */
+    flex-direction: column;   /* Stacks items vertically */
+    justify-content: center;  /* Vertically centers items */
+    align-items: center;      /* Horizontally centers items */
+}
+ 
+.title {
+    text-align: center;        /* Ensures text is centered horizontally */
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+ 
+.step-indicator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+ 
+.step {
+    background-color: #0b3c73;
+    color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1rem;
+}
+ 
+.step-line {
+    height: 4px;
+    background-color: #0b3c73;
+    width: 120px;
+    border-radius: 2px;
+}
+ 
+.content-wrapper {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+ 
+/* Other styles remain the same */
+ 
+ 
+  /* ID BOX */
+  .id-box {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 0;
+    flex: 1;
+    font-weight: bold;
+    max-width: 400px;
+    height: 100%;
+    max-width: 500px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+ 
+  .id-box-header {
+    background: #0b3c73;
+    font-weight: bold;
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem 1rem 0 0;
+  }
+ 
+  .id-box h4 {
+    margin: 0;
+    font-size: 1rem;
+  }
+ 
+  .id-image {
+    width: 100%;
+    border-radius: 0;
+    display: block;
+  }
+ 
+  .alert-text {
+    font-size: 0.85rem;
+    color: #337ab7;
+    margin: 0.75rem 1rem;
+    text-align: left;
+  }
+ 
+  /* INFO FORM */
+  .info-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+ 
+  .form-header {
+ 
+    font-size: 1rem;
+    font-weight: bold;
+    border-bottom: 3px solid #394ba4;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    width: 100%; /* make the line span full width */
+    text-align: left; /* optional: to keep text aligned */
+  }
+ 
+ 
+  .validation-form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+ 
+  .validation-form-row label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+    display: block;
+  }
+ 
+  .validation-form-row-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+ 
+  .validation-input {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 1rem; /* Or try 9999px for full pill shape */
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 500px;
+  }
+ 
+  .validation-input::placeholder {
+    color: #999;
+  }
+ 
+  .full-width {
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+ 
+  .button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+ 
+  .cancel-btn,
+  .submit-btn {
+    padding: 0.5rem 1.25rem;
+    border: none;
+    border-radius: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.95rem;
+    width: auto;
+  }
+ 
+ 
+.cancel-confirmation,
+.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.95rem;
+  height: 42px; /* force equal height */
+  line-height: 1;
+ 
+}
+ 
+ 
+  .cancel-confirmation {
+    background: #f66;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;    
+    font-weight: bold;
+    margin-right: 0.75rem
+  }
+ 
+  .submit-btn {
+    background: #002e6d;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+ 
+  .button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem; /* adjust gap as needed */
+    margin-top: 2rem;
+  }
+ 
+  @media (max-width: 768px) {
+    .content-wrapper {
+      flex-direction: column;
+    }
+ 
+    .form-row {
+      flex-direction: column;
+    }
+ 
+    .step-line {
+      width: 80px;
+    }
+  }
+ 
+ 

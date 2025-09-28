@@ -1,0 +1,448 @@
+IRF ORIGINAL CSS
+
+
+/* Blur effect only for the form */
+.blurred {
+  filter: blur(8px);
+  pointer-events: none;
+  transition: filter 0.3s ease-in-out;
+}
+ 
+/* Modal Overlay (dark background effect) */
+.incidents-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+ 
+/* Modal Box */
+.incidents-modal-content {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+ 
+/* Modal Title */
+.incidents-modal-content h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #00264d;
+  font-weight: bold;
+}
+ 
+/* Modal Text */
+.incidents-modal-content p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+ 
+/* Modal Buttons Container */
+.incidents-modal-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  justify-content: center;
+}
+ 
+/* Modal Accept Button */
+.incidents-modal-button.accept,
+.incidents-modal-content .incidents-modal-button.accept {
+  background-color: #28a745;
+  color: #fff;
+  flex: 1 1 0;
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0;
+  transition: background 0.2s;
+  text-align: center;
+  text-decoration: none;
+}
+ 
+/* Modal Decline Button */
+.incidents-modal-button.decline,
+.incidents-modal-content .incidents-modal-button.decline {
+  background-color: #f44242;
+  color: #fff;
+  flex: 1 1 0;
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0;
+  transition: background 0.2s;
+  text-align: center;
+  text-decoration: none;
+}
+ 
+/* Modal Accept Hover */
+.incidents-modal-button.accept:hover,
+.incidents-modal-content .incidents-modal-button.accept:hover {
+  background-color: #3367d6;
+}
+ 
+/* Modal Decline Hover */
+.incidents-modal-button.decline:hover,
+.incidents-modal-content .incidents-modal-button.decline:hover {
+  background-color: #b71c1c;
+}
+ 
+/* Responsive for modal buttons */
+@media (max-width: 600px) {
+  .incidents-modal-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .incidents-modal-button {
+    font-size: 16px;
+    padding: 12px 0;
+  }
+}
+ 
+/* Animation for Modal */
+@keyframes fadeIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+ 
+.incident-form-container {
+  width: 80%;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  border: 2px solid black;
+  padding: 20px;
+  background: white;
+  margin-top: 90PX;
+}
+ 
+.incident-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 2px solid black;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+ 
+.incident-police-info {
+  text-align: center;
+}
+ 
+.police-instructions {
+  font-size: 12px;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+ 
+.police-section {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+ 
+.gray-bg {
+  background-color: #f2f2f2;
+}
+ 
+.police-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+}
+ 
+.police-grid-5col {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px; /* slightly increased gap for better spacing */
+  margin-bottom: 10px;
+}
+
+.police-grid-1col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+ 
+label {
+  display: block;
+  font-weight: bold;
+}
+ 
+input, textarea, select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 5px;
+  border: 1px solid #000;
+  overflow: visible;
+  font-size: 14px; /* Ensure consistent font size */
+}
+ 
+textarea {
+  height: auto; /* Allow dynamic height adjustment */
+  resize: none; /* Prevent manual resizing */
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: break-word; /* Ensure long words wrap */
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: pre-wrap; /* Preserve line breaks and ensure wrapping */
+}
+ 
+textarea[name="narrative"] {
+  min-height: 150px;
+  max-height: none;
+  overflow: hidden; /* Prevent scrollbars */
+  font-size: 14px;
+  line-height: 1.5;
+  word-wrap: break-word; /* Break long words */
+  overflow-wrap: break-word; /* Ensure long words wrap */
+  white-space: pre-wrap; /* Preserve line breaks and ensure wrapping */
+  box-sizing: border-box; /* Include padding and border in height/width */
+}
+ 
+.police-section label textarea {
+  padding: 10px;
+  box-sizing: border-box;
+}
+ 
+.incident-dropdown {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #000;
+  background: white;
+  font-size: 14px; /* Match font size */
+}
+ 
+.police-title {
+    text-align: center;
+}
+ 
+.police-dropdown {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #000;
+    background: white;
+    font-size: 14px; /* Match font size */
+  }
+
+  .police-buttonsend {
+    background-color: #00264d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-right: 20px; /* Adds spacing */
+    margin-bottom: 30px;
+    border-radius: 5px;
+  }
+
+  .police-buttonuploads {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-right: 20px; /* Adds spacing */
+    margin-bottom: 30px;
+    border-radius: 5px;
+  }
+ 
+  .police-buttonsave {
+    background-color: #f44336;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-right: 20px; /* Adds spacing */
+    margin-bottom: 30px;
+  }
+ 
+  .police-buttonsave:hover {
+    background-color: #d32f2f;
+  }
+ 
+  .police-button {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Keeps buttons separate */
+  }
+ 
+  .image-preview {
+    margin-top: 10px;
+  }
+ 
+  .image-preview img {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 5px;
+  }
+ 
+  .police-buttonupload {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-right: 20px; /* Adds spacing */
+    margin-bottom: 30px;
+  }
+ 
+  .incident-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+ 
+  .incident-modal-content {
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    position: relative; /* Required for positioning the close button */
+  }
+ 
+  .incident-modal-content-large {
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+  }
+ 
+  .incident-image-preview {
+    margin-top: 15px;
+  }
+ 
+  .incident-modal-button {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: none;
+    background-color: #00264d;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+ 
+  .incident-modal-button:hover {
+    background-color: #0056b3;
+  }
+ 
+  .incident-close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+ 
+  .incident-close-button:hover {
+    color: #ff0000;
+  }
+ 
+.narrative-render-div {
+  white-space: pre-wrap; /* Preserve line breaks */
+  word-wrap: break-word; /* Break long words */
+  border: 1px solid #000;
+  padding: 5px;
+  min-height: 150px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 16px; /* Add space between Agree & Disagree buttons */
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.other-address-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 10px;
+  align-items: flex-end;
+}
+.other-address-row label {
+  flex: 1 1 180px;
+  min-width: 180px;
+}
+.otherBarangay {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #000;
+  background: white;
+  font-size: 14px;
+}
+.otherTownCity {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #000;
+  background: white;
+  font-size: 14px;
+}
+.otherVillage {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #000;
+  font-size: 14px;
+}
+

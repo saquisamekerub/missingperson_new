@@ -1,0 +1,400 @@
+/* General Page Styling */
+.reports-management-page {
+    padding: 30px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ece9e6, #ffffff);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.reports-container {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    overflow-x: auto;
+    margin-top: 20px; /* Add some margin to the top */
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Page Header */
+.reports-title {
+    text-align: center;
+    color:  #00264d;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.reports-btn-reports-status {
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    white-space: nowrap;
+    background-color: #ffbc00;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Filter & Search */
+.reports-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.reports-select,
+.reports-search {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease-in-out;
+}
+
+.reports-search {
+    width: 250px;
+}
+
+.reports-select:focus,
+.reports-search:focus {
+    outline: none;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.4);
+}
+
+/* Table Container */
+.reports-table-container {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    overflow-x: auto;
+    
+}
+
+/* Table Styling */
+.reports-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    table-layout: auto; /* allow the table to shrink columns if needed */
+}
+
+.reports-table th {
+    background: #1A4378;
+    color: white;
+    font-weight: 600;
+    padding: 14px;
+    text-transform: uppercase;
+}
+
+.reports-table th, .reports-table td {
+    padding: 14px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    
+}
+
+.reports-table tr:hover {
+    background: rgba(0, 123, 255, 0.1);
+}
+
+/* Status Labels */
+.reports-status {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 20px;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+}
+
+.reports-status-pending {
+    background: rgba(255, 193, 7, 0.2); /* Yellow */
+    color: #f39c12;
+}
+
+.reports-status-resolved {
+    background: rgba(46, 204, 113, 0.2); /* Green */
+    color: #2ecc71;
+}
+
+.reports-status-unresolved {
+    background: rgba(231, 76, 60, 0.2); /* Red */
+    color: #e74c3c;
+}
+
+/* Action Buttons */
+.reports-actions {
+    display: flex;
+    justify-content: center; /* Center buttons horizontally */
+    align-items: center; /* Align them properly */
+    gap: 10px; /* Space between buttons */
+    flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+
+.reports-btn {
+    height: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    white-space: nowrap;
+    width: auto;
+    min-width: 100px;
+    padding: 10px 16px;
+    white-space: nowrap;
+}
+
+.reports-view {
+    background: #007bff;
+    color: white;
+}
+
+.reports-status {
+    background: #ffbc00;
+    color: white;
+}
+
+.reports-delete {
+    background: #e74c3c;
+    color: white;
+}
+
+.reports-btn:hover {
+    filter: brightness(90%);
+    transform: scale(1.05);
+}
+
+/* Empty Data */
+.reports-no-data {
+    text-align: center;
+    color: #7a7a7a;
+    font-size: 16px;
+    padding: 20px;
+}
+
+/* Glassmorphism Modal */
+.viewreport-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.viewreport-modal-content {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 30px;
+    border-radius: 12px;
+    width: 450px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: slideIn 0.3s ease-in-out;
+}
+
+.viewreport-modal-header {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.viewreport-modal-body {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.viewreport-modal-close {
+    background: #dc3545;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+.viewreport-modal-close:hover {
+    background: #c82333;
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .reports-container {
+        margin-left: 220px;
+    }
+
+    .reports-controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .reports-select,
+    .reports-search {
+        width: 100%;
+    }
+
+    .reports-table th,
+    .reports-table td {
+        font-size: 14px;
+    }
+}
+
+/* Custom styling for different statuses */
+.reports-select-status {
+    padding: 5px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #ffbc00;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Status Labels */
+.reports-status-button {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #ffbc00;
+    color: #fff;
+    width: 120px; /* Uniform width */
+}
+
+/* Status Labels */
+.reports-status {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 20px;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+    width: 140px; /* Uniform width for consistency */
+    text-transform: capitalize;
+}
+
+/* Pending Status */
+.reports-status-pending {
+    background: rgba(255, 193, 7, 0.2); /* Light Yellow */
+    color: #f39c12;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Under-Reviewed Status */
+.reports-status-unresolved {
+    background: rgba(52, 152, 219, 0.2); /* Light Blue */
+    color: #3498db;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+/* Resolved Status */
+.reports-status-resolved {
+    background: rgba(46, 204, 113, 0.2); /* Light Green */
+    color: #2ecc71;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+/* Hover Effects */
+.reports-status:hover {
+    filter: brightness(90%);
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.reports-table td:last-child {
+    display: flex;
+    flex-direction: row; /* This ensures horizontal alignment */
+    justify-content: center; /* Center them within the cell */
+    gap: 10px; /* Space between buttons */
+    align-items: center; /* Align them vertically */
+  }
+
+  .reports-table th:nth-child(1),
+.reports-table td:nth-child(1) {
+    width: 150px;
+}
+
+.reports-table th:nth-child(4),
+.reports-table td:nth-child(4) {
+    min-width: 200px; /* For 'Date of Last Seen' */
+}
+
+.reports-table th:nth-child(7),
+.reports-table td:nth-child(7) {
+    min-width: 180px; /* 🕒 Created At */
+}
+
+.reports-table td:nth-child(4),
+.reports-table td:nth-child(7) {
+    white-space: nowrap;
+}

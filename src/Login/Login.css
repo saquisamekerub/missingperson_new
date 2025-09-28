@@ -1,0 +1,251 @@
+/* Reset and Base Styling */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+  height: 100%;
+}
+
+.login-container {
+  display: flex;
+  height: 100vh; /* Full height of the viewport */
+  width: 100vw; /* Full width of the viewport */
+  position: relative;
+}
+
+/* Carousel Section */
+.carousel-section {
+  flex: 1; /* Takes up half of the screen */
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel {
+  height: 100%;
+  display: flex;
+  animation: slide 9s infinite;
+}
+
+.carousel-image {
+  height: 100%;
+  width: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* Form Section */
+.form-section {
+  flex: 1; /* Takes up half of the screen */
+  background-color: #f1f3f5; /* Light gray background */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  max-width: 400px;
+  width: 100%;
+}
+
+form .form-label {
+  font-weight: bold;
+  color:#001F54;
+}
+
+form .form-control {
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+form .btn {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form .btn:hover {
+  background-color: #0056b3;
+  cursor: pointer;
+}
+
+a {
+  color: #007bff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.welcome {
+  font-size: 40px;
+  margin-bottom: 20px;
+  position: absolute;
+  top: 300px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 1; /* Ensure the text is above the image */
+  color: white;
+  font-weight: bold; /* Makes the text bold */
+}
+
+.fw-bold {
+  color:#001F54;
+}
+
+.form-check-label {
+  color:#001F54;
+}
+
+.button-signin {
+ color: #FFFF;
+ border-radius: 10px;
+ background: linear-gradient(to right, #001F54, #4169E1);
+  border: none;
+ width: 350px;
+ border: none;
+ height: 35px;
+}
+
+.forgot-signup {
+  text-decoration: none;
+  color: #001F54;
+
+  }
+
+/* Google Login Button */
+.google-login-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: 50px;
+  background-color: white;
+  border: 1px solid #ced4da;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.google-login-button:hover {
+  background-color: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+.app-icon {
+  width: 120px;  /* Adjust size */
+  height: auto;  /* Maintain aspect ratio */
+  margin-bottom: 10px; /* Keep spacing */
+}
+
+/* Email Input Styles */
+.email-input-wrapper {
+  position: relative;
+}
+
+.input-icon-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.email-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.email-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.email-input {
+  padding-left: 40px !important;
+}
+
+/* Password Input Styles */
+.password-input-wrapper {
+  position: relative;
+}
+
+.password-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  /* Use a lighter blue for the icon if needed */
+}
+
+.password-input {
+  padding-left: 40px !important;
+  border-radius: 8px;
+  border: 1px solid #e3e8ee;
+  background: #fff;
+  font-size: 16px;
+  color: #222;
+}
+
+/* Loading Spinner and Logo Overlay */
+.login-loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.login-loading-logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.login-spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #3498db;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Liter&family=Merriweather:ital,wght@0,300;1,300&family=Outfit:wght@100..900&family=Ubuntu&display=swap');
+ 
+ 
+ 
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+ 
+ 
+ 
+ 
+.faqcontainer {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    color: #00264d;
+    font-weight: bold;
+  }
+ 
+  .faqcontainer h2{
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    color: #00264d;
+    font-weight: bold;
+  }
+ 
+  .faqitem {
+    margin: 10px 0;
+    font-family: "Lato", sans-serif;
+    font-weight: bold;
+ 
+ 
+ 
+  }
+ 
+  .faqquestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: rgb(238, 243, 255);
+    font-size: 16px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 5px;
+    font-family: "Lato", sans-serif;
+  }
+ 
+  .faqquestion i {
+    font-size: 20px;
+    margin-left: 10px;
+  }
+ 
+  .faqanswer {
+    text-align: left;
+    padding: 15px;
+    background: white;
+    border-left: 4px solid #0056b3;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+  }
+ 
+ 
+ 
+ 
+  .hotlinecontainer{
+    font-family: "Lato", sans-serif;
+    margin-top: 20px;
+    padding: 20px;
+    font-weight: bold;
+    color: #0056b3;
+    background: rgb(230, 238, 255);
+    border-radius: 5px
+  }
+ 
+  .faqcontact {
+    font-family: "Lato", sans-serif;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #5c5d5e;
+    border-radius: 5px
+   
+  }
+ 
+ 
+ 
+  .callbutton {
+    font-family: "Lato", sans-serif;
+    background: #0056b3;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    border-radius: 50px;
+  }
+ 
+ 
+ 

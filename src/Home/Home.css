@@ -1,0 +1,358 @@
+/* CSS Code (HomePage.css) */
+
+/* Scope all styles to .homepage to avoid global conflicts */
+.homepage .fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.homepage .fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.homepage .hero-image {
+  transform: translateY(0);
+  transition: transform 0.3s ease-out;
+}
+
+@media (min-width: 768px) {
+  .homepage .hero-image {
+    will-change: transform;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.homepage .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #00264d;
+  padding: 10px 20px;
+  color: white;
+}
+
+.homepage .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.homepage .nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.homepage .nav a:hover {
+  text-decoration: underline;
+}
+
+.homepage .hero-section {
+  position: relative;
+  height: 300px;
+}
+
+.homepage .hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 135%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.homepage .hero-rectangle {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  width: 70%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.homepage .hero-title {
+  color: white;
+}
+
+.homepage .hero-rectangle h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.homepage .hero-rectangle p {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.homepage .explore-section {
+  text-align: center;
+  padding: 20px;
+  margin-top: 175px;
+}
+
+.homepage .explore-section h2 {
+  font-size: 28px;
+  color: #00264d;
+  margin-bottom: 50px;
+}
+
+.homepage .explore-options {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+.homepage .option i {
+  font-size: 40px; /* Adjust size of Bootstrap icons */
+  color: #00264d; /* Icon color */
+  margin-bottom: 10px;
+}
+
+.homepage .option p {
+  font-size: 14px;
+  color: #00264d;
+}
+
+.homepage .option:hover p {
+  text-decoration: underline;
+}
+
+.homepage .option:hover i {
+  color: #0056b3; /* Change color on hover */
+}
+
+.homepage .about-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #00264d;
+  margin-top: 100px;
+}
+
+.homepage .about-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  max-width: 1200px;
+  gap: 20px;
+}
+
+.homepage .about-image {
+  width: 40%; /* Adjust image size */
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.homepage .about-text {
+  width: 60%; /* Adjust text size */
+  text-align: left;
+}
+
+.homepage .about-text h2 {
+  font-size: 28px;
+  color: #00264d;
+  margin-bottom: 20px;
+}
+
+.homepage .about-text p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Chatbot */
+.homepage .messenger-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  z-index: 1000;
+}
+
+.homepage .messenger-bubble {
+  width: 60px;
+  height: 60px;
+  background-color: #0084ff;
+  border-radius: 50%;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.homepage .messenger-bubble:hover {
+  background-color: #006bbf;
+  transform: scale(1.1);
+}
+
+.homepage .messenger-bubble i {
+  color: white;
+  font-size: 28px;
+}
+
+/* Chatbox */
+.homepage .messenger-chatbox {
+  width: 350px;
+  height: 450px;
+  background-color: white;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  animation: slide-up 0.3s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.homepage .chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #0084ff;
+  color: white;
+  font-size: 16px;
+}
+
+.homepage .chat-body {
+  flex: 1;
+  padding: 10px;
+  background-color: #f5f5f5;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.homepage .message {
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.homepage .message.received {
+  background-color: #e5e5ea;
+  align-self: flex-start;
+}
+
+.homepage .message.sent {
+  background-color: #0084ff;
+  color: white;
+  align-self: flex-end;
+}
+
+.homepage .chat-footer {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.homepage .chat-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.homepage .send-button {
+  background-color: #0084ff;
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.homepage .send-button:hover {
+  background-color: #006bbf;
+}
+
+.homepage .FAQScontainer {
+  font-weight: bold;
+  font-family: "Lato", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  max-width: 600px;
+  padding: 20px;
+  background-color: #c6e2ff;
+  margin: 100px auto;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.homepage .FAQStitle {
+  font-weight: bold;
+  font-family: "Lato", sans-serif;
+  color: rgb(15, 43, 103);
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.homepage .FAQSsubtitle {
+  font-family: "Lato", sans-serif;
+  font-weight: bold;
+  color: rgb(15, 43, 103);
+  font-size: 16px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.homepage .info-circle {
+  color: rgb(15, 43, 103);
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.homepage {
+  margin-top: 60px; /* Adjust based on Navbar height */
+}
